@@ -1,0 +1,29 @@
+.container {
+  text-align: center;
+  margin-top: 50px;
+  font-family: Arial, sans-serif;
+}
+
+#color-box {
+  width: 800px;
+  height: 800px;
+  margin: 20px auto;
+  background-color: hwb(204 5% 21%);
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+#change-color-btn {
+  padding: 20px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  background-color: hsl(240, 83%, 12%);
+  color: white;
+  border: none;
+  border-radius: 15px;
+  transition: background-color 0.2s ease;
+}
+
+#change-color-btn:hover {
+  background-color: hsl(138, 82%, 39%);
+}
